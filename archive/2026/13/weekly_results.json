@@ -1,0 +1,142 @@
+[
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 130.56,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "W",
+    "opponent": "Joe",
+    "manager": "Mitch"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 80.52,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "L",
+    "opponent": "Mitch",
+    "manager": "Joe"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 42.6,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "L",
+    "opponent": "Ethan",
+    "manager": "Keegan"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 100.28,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "W",
+    "opponent": "Keegan",
+    "manager": "Ethan"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 86.52,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "L",
+    "opponent": "Mel",
+    "manager": "Betty"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 91.48,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "W",
+    "opponent": "Betty",
+    "manager": "Mel"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 117.9,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "W",
+    "opponent": "Coulton",
+    "manager": "Travis"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 89.06,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "L",
+    "opponent": "Travis",
+    "manager": "Coulton"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 101.52,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "L",
+    "opponent": "Chance",
+    "manager": "Hogan"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 123.9,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "W",
+    "opponent": "Hogan",
+    "manager": "Chance"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 107.1,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "W",
+    "opponent": "Mason",
+    "manager": "Jason"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 70.54,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "L",
+    "opponent": "Jason",
+    "manager": "Mason"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 104.66,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "W",
+    "opponent": "Eric",
+    "manager": "Clint"
+  },
+  {
+    "season": 2026,
+    "week": 13,
+    "points_for": 63.92,
+    "playoffs": 0,
+    "consolation": 0,
+    "result": "L",
+    "opponent": "Clint",
+    "manager": "Eric"
+  }
+]

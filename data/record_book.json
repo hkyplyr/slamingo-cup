@@ -77,57 +77,57 @@
       },
       {
         "rank": 2,
+        "manager": "Keegan",
+        "footer": "Week 13, 2026 (vs. Ethan)",
+        "value": "42.60"
+      },
+      {
+        "rank": 3,
         "manager": "Chance",
         "footer": "Week 1, 2023 (vs. Travis)",
         "value": "44.72"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "manager": "Mitch",
         "footer": "Week 11, 2025 (vs. Clint)",
         "value": "46.92"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "manager": "Mel",
         "footer": "Week 7, 2022 (vs. Mason)",
         "value": "50.50"
       },
       {
-        "rank": 5,
+        "rank": 6,
         "manager": "Chance",
         "footer": "Week 8, 2020 (vs. Hogan)",
         "value": "53.14"
       },
       {
-        "rank": 6,
+        "rank": 7,
         "manager": "Mitch",
         "footer": "Week 13, 2025 (vs. Mel)",
         "value": "55.04"
       },
       {
-        "rank": 7,
+        "rank": 8,
         "manager": "Ethan",
         "footer": "Week 4, 2026 (vs. Betty)",
         "value": "55.62"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "manager": "Keegan",
         "footer": "Week 6, 2022 (vs. Betty)",
         "value": "56.12"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "manager": "Joe",
         "footer": "Week 1, 2024 (vs. Betty)",
         "value": "56.22"
-      },
-      {
-        "rank": 10,
-        "manager": "Mel",
-        "footer": "Week 9, 2020 (vs. Keegan)",
-        "value": "56.32"
       }
     ]
   },
