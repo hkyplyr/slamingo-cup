@@ -62,7 +62,7 @@
       "a": "Betty",
       "b": "Coulton",
       "a_wins": 5,
-      "b_wins": 1,
+      "b_wins": 2,
       "ties": 0
     },
     {
@@ -202,7 +202,7 @@
       "a": "Chance",
       "b": "Ethan",
       "a_wins": 2,
-      "b_wins": 2,
+      "b_wins": 3,
       "ties": 0
     },
     {
@@ -314,7 +314,7 @@
       "a": "Clint",
       "b": "Hogan",
       "a_wins": 1,
-      "b_wins": 0,
+      "b_wins": 1,
       "ties": 0
     },
     {
@@ -566,7 +566,7 @@
       "a": "Eric",
       "b": "Mel",
       "a_wins": 1,
-      "b_wins": 0,
+      "b_wins": 1,
       "ties": 0
     },
     {
@@ -734,7 +734,7 @@
       "a": "Jason",
       "b": "Keegan",
       "a_wins": 2,
-      "b_wins": 6,
+      "b_wins": 7,
       "ties": 0
     },
     {
@@ -846,7 +846,7 @@
       "a": "Joe",
       "b": "Mason",
       "a_wins": 3,
-      "b_wins": 5,
+      "b_wins": 6,
       "ties": 0
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "a": "Mitch",
       "b": "Travis",
-      "a_wins": 4,
+      "a_wins": 5,
       "b_wins": 1,
       "ties": 0
     },
