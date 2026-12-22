@@ -4,81 +4,81 @@
       {
         "player": "Josh Allen",
         "player_id": "4984",
-        "points": "2621.78",
-        "points_per_game": "24.28",
-        "games_played": 108,
+        "points": "2655.32",
+        "points_per_game": "24.36",
+        "games_played": 109,
         "managers": "Mason,Keegan,Spencer,Curt,Mel"
       },
       {
         "player": "Patrick Mahomes",
         "player_id": "4046",
-        "points": "2271.34",
-        "points_per_game": "21.03",
-        "games_played": 108,
+        "points": "2277.80",
+        "points_per_game": "20.90",
+        "games_played": 109,
         "managers": "Betty,Jason,Keegan"
       },
       {
         "player": "Justin Herbert",
         "player_id": "6797",
-        "points": "1920.42",
-        "points_per_game": "17.95",
-        "games_played": 107,
+        "points": "1942.86",
+        "points_per_game": "17.99",
+        "games_played": 108,
         "managers": "Chance,Clint,Joe,Keegan,Betty,Travis"
+      },
+      {
+        "player": "Jared Goff",
+        "player_id": "3163",
+        "points": "1869.86",
+        "points_per_game": "17.48",
+        "games_played": 107,
+        "managers": "Betty,Coulton,Mel,Joe,Mitch,Jason,Spencer"
       },
       {
         "player": "Jalen Hurts",
         "player_id": "6904",
         "points": "1869.82",
-        "points_per_game": "17.98",
-        "games_played": 104,
+        "points_per_game": "17.81",
+        "games_played": 105,
         "managers": "Coulton,Jason,Mel,Betty,Ethan,Keegan"
-      },
-      {
-        "player": "Jared Goff",
-        "player_id": "3163",
-        "points": "1863.28",
-        "points_per_game": "17.58",
-        "games_played": 106,
-        "managers": "Betty,Coulton,Mel,Joe,Mitch,Jason,Spencer"
       },
       {
         "player": "Lamar Jackson",
         "player_id": "4881",
         "points": "1842.76",
-        "points_per_game": "20.03",
-        "games_played": 92,
+        "points_per_game": "19.81",
+        "games_played": 93,
         "managers": "Mitch,Coulton,Spencer,Mel,Jason"
       },
       {
         "player": "Joe Burrow",
         "player_id": "6770",
-        "points": "1805.92",
+        "points": "1823.10",
         "points_per_game": "17.53",
-        "games_played": 103,
+        "games_played": 104,
         "managers": "Chance,Hogan,Mason,Jason H.,Curt,Mitch,Mel,Travis"
       },
       {
         "player": "Dak Prescott",
         "player_id": "3294",
-        "points": "1695.18",
-        "points_per_game": "18.63",
-        "games_played": 91,
+        "points": "1723.22",
+        "points_per_game": "18.73",
+        "games_played": 92,
         "managers": "Chance,Hogan,Joe,Betty,Jason"
       },
       {
         "player": "Matthew Stafford",
         "player_id": "421",
-        "points": "1693.44",
-        "points_per_game": "16.13",
-        "games_played": 105,
+        "points": "1708.44",
+        "points_per_game": "16.12",
+        "games_played": 106,
         "managers": "Joe,Betty,Chance,Hogan,Jason"
       },
       {
         "player": "Baker Mayfield",
         "player_id": "4892",
-        "points": "1601.94",
-        "points_per_game": "15.71",
-        "games_played": 102,
+        "points": "1607.82",
+        "points_per_game": "15.61",
+        "games_played": 103,
         "managers": "Ethan,Mel,Joe,Eric,Travis,Mason"
       }
     ],
@@ -86,116 +86,124 @@
       {
         "player": "Derrick Henry",
         "player_id": "3198",
-        "points": "1702.00",
-        "points_per_game": "15.91",
-        "games_played": 107,
+        "points": "1713.90",
+        "points_per_game": "15.87",
+        "games_played": 108,
         "managers": "Mason,Mel,Travis,Keegan,Mitch,Betty,Jason H."
       },
       {
         "player": "Jonathan Taylor",
         "player_id": "6813",
-        "points": "1546.80",
-        "points_per_game": "15.78",
-        "games_played": 98,
+        "points": "1553.90",
+        "points_per_game": "15.70",
+        "games_played": 99,
         "managers": "Coulton,Eric,Joe,Hogan,Keegan,Mel"
       },
       {
         "player": "Christian McCaffrey",
         "player_id": "4034",
-        "points": "1501.56",
-        "points_per_game": "14.87",
-        "games_played": 101,
+        "points": "1526.26",
+        "points_per_game": "14.96",
+        "games_played": 102,
         "managers": "Mason,Jason,Coulton,Chance,Mel,Betty,Joe"
       },
       {
         "player": "Josh Jacobs",
         "player_id": "5850",
-        "points": "1377.10",
-        "points_per_game": "13.50",
-        "games_played": 102,
+        "points": "1394.10",
+        "points_per_game": "13.53",
+        "games_played": 103,
         "managers": "Joe,Hogan,Chance,Jason,Travis"
       },
       {
         "player": "Alvin Kamara",
         "player_id": "4035",
-        "points": "1299.60",
-        "points_per_game": "13.83",
-        "games_played": 94,
+        "points": "1301.00",
+        "points_per_game": "13.69",
+        "games_played": 95,
         "managers": "Curt,Keegan,Mason,Joe,Jason,Mitch,Mel"
       },
       {
         "player": "D'Andre Swift",
         "player_id": "6790",
-        "points": "1221.60",
-        "points_per_game": "12.34",
-        "games_played": 99,
+        "points": "1236.10",
+        "points_per_game": "12.36",
+        "games_played": 100,
         "managers": "Coulton,Chance,Mason,Jason,Travis"
       },
       {
         "player": "Saquon Barkley",
         "player_id": "4866",
-        "points": "1220.50",
-        "points_per_game": "14.03",
-        "games_played": 87,
+        "points": "1227.10",
+        "points_per_game": "13.94",
+        "games_played": 88,
         "managers": "Chance,Travis,Keegan,Mitch,Jason"
       },
       {
         "player": "Aaron Jones",
         "player_id": "4199",
-        "points": "1183.00",
-        "points_per_game": "11.71",
-        "games_played": 101,
+        "points": "1190.30",
+        "points_per_game": "11.67",
+        "games_played": 102,
         "managers": "Chance,Joe,Jason,Mason,Mitch,Coulton,Mel"
       },
       {
         "player": "Tony Pollard",
         "player_id": "5967",
-        "points": "1166.80",
-        "points_per_game": "11.11",
-        "games_played": 105,
+        "points": "1183.60",
+        "points_per_game": "11.17",
+        "games_played": 106,
         "managers": "Chance,Hogan,Ethan,Keegan,Curt"
       },
       {
-        "player": "David Montgomery",
-        "player_id": "5892",
-        "points": "1148.34",
-        "points_per_game": "11.72",
-        "games_played": 98,
-        "managers": "Mitch,Jason,Joe,Betty,Keegan"
+        "player": "Jahmyr Gibbs",
+        "player_id": "9221",
+        "points": "1164.20",
+        "points_per_game": "19.73",
+        "games_played": 59,
+        "managers": "Clint,Betty,Mel,Mason"
       }
     ],
     "WR": [
       {
         "player": "CeeDee Lamb",
         "player_id": "6786",
-        "points": "1515.40",
-        "points_per_game": "14.57",
-        "games_played": 104,
+        "points": "1518.50",
+        "points_per_game": "14.46",
+        "games_played": 105,
         "managers": "Mason,Coulton,Betty,Mel,Mitch,Spencer"
       },
       {
         "player": "Davante Adams",
         "player_id": "2133",
         "points": "1499.00",
-        "points_per_game": "14.55",
-        "games_played": 103,
+        "points_per_game": "14.41",
+        "games_played": 104,
         "managers": "Travis,Keegan,Mitch,Ethan"
       },
       {
         "player": "Justin Jefferson",
         "player_id": "6794",
-        "points": "1469.84",
-        "points_per_game": "13.61",
-        "games_played": 108,
+        "points": "1485.24",
+        "points_per_game": "13.63",
+        "games_played": 109,
         "managers": "Joe,Mel,Jason,Ethan,Chance"
       },
       {
         "player": "Ja'Marr Chase",
         "player_id": "7564",
-        "points": "1404.12",
-        "points_per_game": "15.96",
-        "games_played": 88,
+        "points": "1426.72",
+        "points_per_game": "16.03",
+        "games_played": 89,
         "managers": "Mel,Ethan,Coulton,Hogan,Jason"
+      },
+      {
+        "player": "Amon-Ra St. Brown",
+        "player_id": "7547",
+        "points": "1323.88",
+        "points_per_game": "14.39",
+        "games_played": 92,
+        "managers": "Coulton,Hogan,Mitch,Mel,Joe"
       },
       {
         "player": "Tyreek Hill",
@@ -206,102 +214,94 @@
         "managers": "Keegan,Betty,Coulton,Travis,Hogan,Ethan"
       },
       {
-        "player": "Amon-Ra St. Brown",
-        "player_id": "7547",
-        "points": "1318.98",
-        "points_per_game": "14.49",
-        "games_played": 91,
-        "managers": "Coulton,Hogan,Mitch,Mel,Joe"
-      },
-      {
         "player": "Stefon Diggs",
         "player_id": "2449",
-        "points": "1304.72",
-        "points_per_game": "12.19",
-        "games_played": 107,
+        "points": "1314.62",
+        "points_per_game": "12.17",
+        "games_played": 108,
         "managers": "Mason,Keegan,Chance,Mitch,Jason"
-      },
-      {
-        "player": "DK Metcalf",
-        "player_id": "5846",
-        "points": "1201.10",
-        "points_per_game": "11.44",
-        "games_played": 105,
-        "managers": "Mel,Jason,Jason H.,Ethan"
       },
       {
         "player": "Mike Evans",
         "player_id": "2216",
-        "points": "1200.70",
-        "points_per_game": "12.25",
-        "games_played": 98,
+        "points": "1213.80",
+        "points_per_game": "12.26",
+        "games_played": 99,
         "managers": "Travis,Jason,Hogan,Ryan,Clint"
       },
       {
-        "player": "A.J. Brown",
-        "player_id": "5859",
-        "points": "1179.30",
-        "points_per_game": "11.56",
-        "games_played": 102,
-        "managers": "Mason,Ryan,Chance,Jason,Mel"
+        "player": "DK Metcalf",
+        "player_id": "5846",
+        "points": "1210.80",
+        "points_per_game": "11.42",
+        "games_played": 106,
+        "managers": "Mel,Jason,Jason H.,Ethan"
+      },
+      {
+        "player": "DJ Moore",
+        "player_id": "4983",
+        "points": "1191.98",
+        "points_per_game": "11.25",
+        "games_played": 106,
+        "managers": "Hogan,Betty,Chance,Mitch,Clint"
       }
     ],
     "TE": [
       {
         "player": "Travis Kelce",
         "player_id": "1466",
-        "points": "1335.16",
-        "points_per_game": "12.60",
-        "games_played": 106,
+        "points": "1343.86",
+        "points_per_game": "12.56",
+        "games_played": 107,
         "managers": "Keegan,Travis,Chance"
       },
       {
         "player": "George Kittle",
         "player_id": "4217",
-        "points": "1053.50",
-        "points_per_game": "10.86",
-        "games_played": 97,
-        "managers": "Mel,Ethan,Coulton,Eric,Mason,Joe,Curt"
+        "points": "1065.30",
+        "points_per_game": "10.87",
+        "games_played": 98,
+        "managers": "Mel,Ethan,Eric,Coulton,Mason,Joe,Curt"
       },
       {
         "player": "Mark Andrews",
         "player_id": "5012",
-        "points": "952.60",
-        "points_per_game": "9.16",
-        "games_played": 104,
+        "points": "956.40",
+        "points_per_game": "9.11",
+        "games_played": 105,
         "managers": "Joe,Coulton,Laura,Ethan"
       },
       {
         "player": "T.J. Hockenson",
         "player_id": "5844",
-        "points": "854.50",
-        "points_per_game": "8.14",
-        "games_played": 105,
+        "points": "866.70",
+        "points_per_game": "8.18",
+        "games_played": 106,
         "managers": "Chance,Keegan,Betty,Jason,Mason,Clint"
       },
       {
         "player": "Dalton Schultz",
         "player_id": "5001",
-        "points": "775.40",
-        "points_per_game": "7.46",
-        "games_played": 104,
+        "points": "781.50",
+        "points_per_game": "7.44",
+        "games_played": 105,
         "managers": "Coulton,Betty,Mitch,Hogan,Chance,Spencer,Jason"
       },
       {
         "player": "Hunter Henry",
         "player_id": "3214",
-        "points": "761.40",
-        "points_per_game": "7.25",
-        "games_played": 105,
+        "points": "773.90",
+        "points_per_game": "7.30",
+        "games_played": 106,
         "managers": "Ethan,Joe,Mel,Jason,Travis,Coulton,Chance,Spencer,Keegan,Mason"
       },
       {
         "player": "Trey McBride",
         "player_id": "8130",
-        "points": "757.10",
+        "points": "767.20",
         "points_per_game": "10.09",
-        "games_played": 75,
-        "managers": "Coulton,Mitch,Clint,Travis"
+        "games_played": 76,
+        "managers": "Coulton,Clint,Mitch,Travis"
       },
       {
         "player": "Dallas Goedert",
@@ -314,17 +314,17 @@
       {
         "player": "Evan Engram",
         "player_id": "4066",
-        "points": "664.40",
-        "points_per_game": "6.39",
-        "games_played": 104,
+        "points": "668.40",
+        "points_per_game": "6.37",
+        "games_played": 105,
         "managers": "Hogan,Joe,Travis,Coulton,Mason,Mel,Eric"
       },
       {
         "player": "Kyle Pitts",
         "player_id": "7553",
-        "points": "650.30",
-        "points_per_game": "7.07",
-        "games_played": 92,
+        "points": "665.00",
+        "points_per_game": "7.15",
+        "games_played": 93,
         "managers": "Jason,Spencer,Mitch,Hogan,Betty,Chance"
       }
     ]
@@ -430,6 +430,14 @@
         "managers": "Jason"
       },
       {
+        "player": "Jahmyr Gibbs",
+        "player_id": "9221",
+        "season": 2026,
+        "points": "354.10",
+        "points_per_game": "27.24",
+        "managers": "Clint"
+      },
+      {
         "player": "Jonathan Taylor",
         "player_id": "6813",
         "season": 2021,
@@ -468,14 +476,6 @@
         "points": "325.50",
         "points_per_game": "20.34",
         "managers": "Hogan"
-      },
-      {
-        "player": "Jahmyr Gibbs",
-        "player_id": "9221",
-        "season": 2026,
-        "points": "325.40",
-        "points_per_game": "27.12",
-        "managers": "Clint"
       },
       {
         "player": "Dalvin Cook",
@@ -520,6 +520,14 @@
         "managers": "Coulton"
       },
       {
+        "player": "Jaxon Smith-Njigba",
+        "player_id": "9488",
+        "season": 2026,
+        "points": "304.76",
+        "points_per_game": "21.77",
+        "managers": "Ethan"
+      },
+      {
         "player": "Tyreek Hill",
         "player_id": "3321",
         "season": 2023,
@@ -534,14 +542,6 @@
         "points": "298.86",
         "points_per_game": "18.68",
         "managers": "Mel"
-      },
-      {
-        "player": "Jaxon Smith-Njigba",
-        "player_id": "9488",
-        "season": 2026,
-        "points": "289.76",
-        "points_per_game": "22.29",
-        "managers": "Ethan"
       },
       {
         "player": "Puka Nacua",
@@ -650,12 +650,12 @@
         "managers": "Joe"
       },
       {
-        "player": "Travis Kelce",
-        "player_id": "1466",
-        "season": 2023,
-        "points": "172.90",
-        "points_per_game": "11.53",
-        "managers": "Chance"
+        "player": "Trey McBride",
+        "player_id": "8130",
+        "season": 2026,
+        "points": "180.50",
+        "points_per_game": "12.89",
+        "managers": "Clint"
       }
     ]
   },

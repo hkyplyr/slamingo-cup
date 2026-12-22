@@ -14,7 +14,7 @@
       "points_for": 10150.48,
       "points_against": 9979.98,
       "playoff_appearances": 5,
-      "avg_finish": 3.8,
+      "avg_finish": 4.7,
       "seasons": 7
     },
     {
@@ -30,15 +30,15 @@
       "all_play_ties": 0,
       "points_for": 10583.54,
       "points_against": 10152.6,
-      "playoff_appearances": 5,
-      "avg_finish": 4.0,
+      "playoff_appearances": 6,
+      "avg_finish": 3.9,
       "seasons": 7
     },
     {
       "name": "Keegan",
       "active": 1,
       "titles": 0,
-      "last_place_finishes": 0,
+      "last_place_finishes": 1,
       "wins": 53,
       "losses": 44,
       "ties": 0,
@@ -48,7 +48,7 @@
       "points_for": 10114.44,
       "points_against": 9820.62,
       "playoff_appearances": 5,
-      "avg_finish": 5.2,
+      "avg_finish": 6.4,
       "seasons": 7
     },
     {
@@ -65,7 +65,7 @@
       "points_for": 9909.04,
       "points_against": 10026.38,
       "playoff_appearances": 3,
-      "avg_finish": 6.5,
+      "avg_finish": 6.6,
       "seasons": 7
     },
     {
@@ -99,7 +99,7 @@
       "points_for": 10163.36,
       "points_against": 10281.18,
       "playoff_appearances": 3,
-      "avg_finish": 6.0,
+      "avg_finish": 6.7,
       "seasons": 7
     },
     {
@@ -115,8 +115,8 @@
       "all_play_ties": 0,
       "points_for": 10596.12,
       "points_against": 10377.78,
-      "playoff_appearances": 3,
-      "avg_finish": 6.2,
+      "playoff_appearances": 4,
+      "avg_finish": 6.1,
       "seasons": 7
     },
     {
@@ -133,7 +133,7 @@
       "points_for": 10435.88,
       "points_against": 10282.62,
       "playoff_appearances": 2,
-      "avg_finish": 7.5,
+      "avg_finish": 7.7,
       "seasons": 7
     },
     {
@@ -149,8 +149,8 @@
       "all_play_ties": 0,
       "points_for": 8788.72,
       "points_against": 8644.88,
-      "playoff_appearances": 2,
-      "avg_finish": 7.6,
+      "playoff_appearances": 3,
+      "avg_finish": 6.7,
       "seasons": 6
     },
     {
@@ -167,7 +167,7 @@
       "points_for": 9430.66,
       "points_against": 9929.8,
       "playoff_appearances": 1,
-      "avg_finish": 9.0,
+      "avg_finish": 9.6,
       "seasons": 7
     },
     {
@@ -184,7 +184,7 @@
       "points_for": 7032.2,
       "points_against": 7279.32,
       "playoff_appearances": 1,
-      "avg_finish": 8.3,
+      "avg_finish": 9.0,
       "seasons": 5
     },
     {
@@ -200,14 +200,14 @@
       "all_play_ties": 0,
       "points_for": 5730.6,
       "points_against": 6066.92,
-      "playoff_appearances": 1,
-      "avg_finish": 8.3,
+      "playoff_appearances": 2,
+      "avg_finish": 7.3,
       "seasons": 4
     },
     {
       "name": "Clint",
       "active": 1,
-      "titles": 0,
+      "titles": 1,
       "last_place_finishes": 0,
       "wins": 19,
       "losses": 9,
@@ -217,8 +217,8 @@
       "all_play_ties": 0,
       "points_for": 2934.64,
       "points_against": 2710.36,
-      "playoff_appearances": 1,
-      "avg_finish": 7.0,
+      "playoff_appearances": 2,
+      "avg_finish": 4.0,
       "seasons": 2
     },
     {
@@ -234,8 +234,8 @@
       "all_play_ties": 0,
       "points_for": 2863.5,
       "points_against": 2847.64,
-      "playoff_appearances": 0,
-      "avg_finish": 9.0,
+      "playoff_appearances": 1,
+      "avg_finish": 7.0,
       "seasons": 2
     },
     {
