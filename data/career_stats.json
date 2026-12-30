@@ -20,7 +20,7 @@
     {
       "name": "Chance",
       "active": 1,
-      "titles": 2,
+      "titles": 3,
       "last_place_finishes": 0,
       "wins": 55,
       "losses": 42,
@@ -31,7 +31,7 @@
       "points_for": 10583.54,
       "points_against": 10152.6,
       "playoff_appearances": 6,
-      "avg_finish": 3.9,
+      "avg_finish": 3.6,
       "seasons": 7
     },
     {
@@ -64,7 +64,7 @@
       "all_play_ties": 1,
       "points_for": 9909.04,
       "points_against": 10026.38,
-      "playoff_appearances": 3,
+      "playoff_appearances": 4,
       "avg_finish": 6.6,
       "seasons": 7
     },
@@ -150,7 +150,7 @@
       "points_for": 8788.72,
       "points_against": 8644.88,
       "playoff_appearances": 3,
-      "avg_finish": 6.7,
+      "avg_finish": 7.0,
       "seasons": 6
     },
     {
@@ -201,13 +201,13 @@
       "points_for": 5730.6,
       "points_against": 6066.92,
       "playoff_appearances": 2,
-      "avg_finish": 7.3,
+      "avg_finish": 7.5,
       "seasons": 4
     },
     {
       "name": "Clint",
       "active": 1,
-      "titles": 1,
+      "titles": 0,
       "last_place_finishes": 0,
       "wins": 19,
       "losses": 9,
@@ -218,7 +218,7 @@
       "points_for": 2934.64,
       "points_against": 2710.36,
       "playoff_appearances": 2,
-      "avg_finish": 4.0,
+      "avg_finish": 4.5,
       "seasons": 2
     },
     {
@@ -235,7 +235,7 @@
       "points_for": 2863.5,
       "points_against": 2847.64,
       "playoff_appearances": 1,
-      "avg_finish": 7.0,
+      "avg_finish": 6.0,
       "seasons": 2
     },
     {
